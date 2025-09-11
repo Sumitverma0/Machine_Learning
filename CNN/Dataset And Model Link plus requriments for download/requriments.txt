@@ -1,0 +1,11 @@
+# the data set is contain 24K photo around 2 GB
+# https://www.kaggle.com/datasets/bhavikjikadara/dog-and-cat-classification-dataset
+
+# MODEL LINK GOOGLE DRIVE AROUND 427MB
+# https://drive.google.com/file/d/1PBVTVdU52BjP1-nh1Mfa_aHx-O9dy8Tx/view?usp=sharing
+streamlit
+tensorflow
+pandas
+numpy
+PIL
+requests
